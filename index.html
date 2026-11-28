@@ -1,301 +1,108 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naseema Mehrabi Aspiring Web Creator</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Naseema Mehrabi — AI Student and Creative Developer</title>
+<meta name="description" content="Portfolio of Naseema Mehrabi, an AI student and creative developer: websites, AI projects, graphic design and video editing.">
+<meta name="theme-color" content="#F2EDFF">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@100..900&family=Caveat+Brush&family=Anton&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
 
-    <!-- Floating Navigation Bar -->
-    <header class="site-header">
-        <nav class="nav-container">
-            <a href="#home" class="nav-logo">Naseema.</a>
-            
-            <div class="nav-links" id="navLinks">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About Me</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#gallery" class="nav-link">Creative Gallery</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
+<nav class="tags" aria-label="Main">
+<button type="button" class="tag t1 pre" data-go="hero"><span class="tgi"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>my studio</span></button>
+<button type="button" class="tag t2 pre" data-go="cases"><span class="tgi"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg>portfolio</span></button>
+<button type="button" class="tag t3 pre" data-go="about"><span class="tgi"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg>about me</span></button>
+<button type="button" class="tag t4 pre" data-go="contact"><span class="tgi"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>let’s talk</span></button>
+</nav>
+<button type="button" class="logo" data-go="hero" aria-label="Back to the start">NASEEMA</button>
 
-            <div class="nav-actions">
-                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-                </button>
-                <a href="#contact" class="btn-primary-nav">Let's Talk</a>
-                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </nav>
-    </header>
+<header id="stage" class="stage" data-mode="hero">
+<div class="scene" id="scene">
+<svg class="wm pre" viewBox="0 0 1440 260" preserveAspectRatio="none" role="img" aria-label="Naseema"><defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2257"/><stop offset=".5" stop-color="#5b3b86" stop-opacity=".95"/><stop offset="1" stop-color="#8d6bc4" stop-opacity=".2"/></linearGradient></defs><text x="14" y="214" textLength="1412" lengthAdjust="spacingAndGlyphs" fill="url(#wg)">NASEEMA</text></svg>
+<img class="cut pre" data-m="assets/images/cutout.webp" alt="Naseema Mehrabi">
+<div class="stk s1 pre"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></i>web</div><div class="stk s2 pre"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.9 2-2 0-.6-.3-1-.6-1.4-.3-.4-.4-.8-.4-1.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4c0-4-4-7.6-9-7.6Z"/></svg></i>graphic</div><div class="stk s3 pre"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></i>video</div>
+<p class="role pre"><span>Naseema Mehrabi</span>AI student and creative developer</p>
+<div class="badge pre" id="badge"><div class="sw"><div class="strap"></div><div class="clip"></div>
+<div class="card"><h4>DESIGNER<br>CARD</h4><span class="yr">2026</span><p class="brole">AI STUDENT // DEVELOPER</p>
+<div class="ph"><img data-m="assets/images/badge-photo.webp" alt=""></div>
+<div class="row"><span>NAME</span><b>NASEEMA MEHRABI</b></div><div class="row"><span>FOCUS</span><b>WEB · GRAPHIC · VIDEO</b></div><div class="row"><span>EMAIL</span><b>rizaihussain43@gmail.com</b></div></div></div></div>
+</div>
 
-    <main>
-        <!-- 1. Hero / Home Section -->
-        <section id="home" class="hero-section">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <span class="hero-eyebrow">ASPIRING WEB CREATOR</span>
-                    <h1 class="hero-title">Ideas into digital experiences.</h1>
-                    <p class="hero-description">
-                        Hi, I'm Naseema Mehrabi — an aspiring web creator exploring website development, AI-powered projects, and digital design.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View My Projects</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <!-- Portrait Placeholder Area -->
-                    <div class="portrait-frame" data-label="PORTRAIT_PLACEHOLDER">
-                        <div class="portrait-inner">
-                            <svg class="portrait-icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                            <span>Your Portrait Here</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-background-decor"></div>
-        </section>
+<div class="proj" id="proj">
+<div class="lvmap" id="lvmap" role="group" aria-label="Choose a project"></div>
+<div class="cart-wrap" id="cartw"><article class="cart" id="cart" tabindex="0" role="button" aria-label="Open the project details">
+<div class="ctop"><span class="clv" id="cLv">LEVEL 01</span><span class="cstars" aria-hidden="true">&#9733; &#9733; &#9733;</span><span class="ctype" id="cType"></span></div>
+<div class="cbody"><div class="shots" id="shots"></div>
+<div class="cinfo"><h2 id="cT"></h2><ul class="rows" id="cR"></ul><p class="cd" id="cD"></p>
+<div class="cbtn"><a class="go" id="cG" target="_blank" rel="noopener">view website &#8599;</a><span class="cmore" id="cMore"></span></div></div></div>
+<div class="grip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</article></div>
+<button type="button" class="nc prev" id="prev"><span class="c"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span><span class="l" id="prevL">back<br> home</span></button>
+<button type="button" class="nc next" id="next"><span class="c"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="l" id="nextL">next<br> case</span></button>
+</div>
+<p class="hint">scroll into the work</p>
+</header>
 
-        <!-- 2. About Me Section -->
-        <section id="about" class="about-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">DISCOVER</span>
-                    <h2 class="section-title">About Me</h2>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text-card">
-                        <p class="about-lead">
-                            I'm an aspiring web creator interested in building useful websites, exploring AI-powered ideas, and creating thoughtful digital experiences. I enjoy experimenting with web technologies and visual design to turn ideas into interactive projects.
-                        </p>
-                    </div>
-                    <div class="about-focus-pillars">
-                        <div class="pillar-card">
-                            <div class="pillar-icon">💻</div>
-                            <h3>Web Development</h3>
-                            <p>Building clean, responsive interfaces with HTML, CSS, and Vanilla JavaScript.</p>
-                        </div>
-                        <div class="pillar-card">
-                            <div class="pillar-icon">✨</div>
-                            <h3>AI-Powered Projects</h3>
-                            <p>Integrating intelligent concepts like browser-based monitoring and assistive workflows.</p>
-                        </div>
-                        <div class="pillar-card">
-                            <div class="pillar-icon">🎨</div>
-                            <h3>Digital Design</h3>
-                            <p>Crafting intuitive layouts, structured wireframes in Figma, and visual graphics.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<main id="page">
+<section id="about" class="sec"><div class="wrap">
+<span class="ts">About me</span>
+<p class="statement">I’m an <span class="chip">AI student</span> and <span class="chip">creative developer</span> who builds <span class="chip">websites</span>, designs <span class="chip">posters</span> and edits <span class="chip">videos</span>.</p>
+<div class="tix"><article class="tk2"><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span><h3>WEB DEVELOPMENT</h3><p>Clean, responsive websites built from scratch.</p><ul class="rows"><li><span>CODE</span><b>HTML · CSS</b></li><li><span>SCRIPT</span><b>Vanilla JavaScript</b></li></ul></article><article class="tk2"><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2Z"/></svg></span><h3>AI PROJECTS</h3><p>Exploring intelligent ideas, from driver monitoring to everyday AI workflows.</p><ul class="rows"><li><span>TOOLS</span><b>ChatGPT · Claude</b></li><li><span>ALSO</span><b>Replika</b></li></ul></article><article class="tk2"><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.9 2-2 0-.6-.3-1-.6-1.4-.3-.4-.4-.8-.4-1.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4c0-4-4-7.6-9-7.6Z"/><circle cx="7.5" cy="11" r="1" fill="currentColor"/><circle cx="10.5" cy="7.5" r="1" fill="currentColor"/><circle cx="15" cy="7.5" r="1" fill="currentColor"/></svg></span><h3>GRAPHIC DESIGN</h3><p>Posters, business cards and visual graphics, plus layouts and wireframes.</p><ul class="rows"><li><span>TOOLS</span><b>Canva · Figma</b></li><li><span>MADE</span><b>Posters · Cards</b></li></ul></article><article class="tk2"><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span><h3>VIDEO EDITING</h3><p>Editing videos to tell a story, from short logo reveals to promo films.</p><ul class="rows"><li><span>TOOLS</span><b>CapCut</b></li><li><span>MADE</span><b>Logo · Promo</b></li></ul></article></div>
+</div></section>
 
-        <!-- 3. Projects Section (Swipeable Carousel) -->
-        <section id="projects" class="projects-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">PORTFOLIO</span>
-                    <h2 class="section-title">Featured Projects</h2>
-                    <p class="section-subtitle">Explore my key developments and concept applications.</p>
-                </div>
+<section id="education" class="sec pale">
+<div class="wrap narrow">
+<span class="ts">Background</span><h2>Education &amp; Training</h2>
+<div class="edrow"><span class="ek2"><i class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></i>Education</span><p><b><span class="hl">Intermediate (HSSC), Computer Science (ICS)</span></b><br>Govt. Girls Sardar Hassan Mussa Girls Degree College, Gulistan Town, Quetta &middot; 2025</p><span class="stamp" aria-hidden="true">COMPLETED<b>2025</b></span></div>
+<div class="edrow"><span class="ek2"><i class="ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></svg></i>Training</span><p><b><span class="hl">One-year course in AI tools, design and web development</span></b><br>Started April 2026 &middot; 6 levels, 2 months each. From prompts and AI tools to coding, design tools and publishing websites.</p></div>
+<div class="stw"><div class="stairs" id="stairs" role="group" aria-label="Course levels"></div><p class="stn" id="stn" aria-live="polite"></p></div>
+</div>
+</section>
 
-                <div class="carousel-wrapper">
-                    <button class="carousel-control prev" id="prevBtn" aria-label="Previous project">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
-                    </button>
-                    
-                    <div class="carousel-track-container">
-                        <div class="carousel-track" id="carouselTrack">
-                            
-                            <!-- Project 1: DriverGuard AI -->
-                            <div class="carousel-slide current-slide">
-                                <div class="project-card-landscape">
-                                    <div class="project-image-container">
-                                        <img src="assets/driverguard-1-home.webp" alt="DriverGuard AI Dashboard Preview" class="project-screenshot">
-                                        <div class="project-overlay-gradient">
-                                            <div class="project-meta-info">
-                                                <span class="project-badge">AI-Powered Driver Monitoring</span>
-                                                <h3 class="project-title">DriverGuard AI</h3>
-                                                <p class="project-desc">A browser-based driver-monitoring concept designed to detect signs of drowsiness and encourage safer breaks.</p>
-                                                <a href="#" class="btn-project-link" target="_blank">View Project &rarr;</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+<section id="gallery" class="sec alt">
+<div class="wrap"><div class="sh"><span class="ts">Visual Works</span><h2>Creative Gallery</h2><p>My creative and digital visual work: posters, business cards and video, made with AI tools and Canva.</p></div></div>
+<div class="gw"><div class="gstack" id="gstack" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Creative gallery"></div><div class="gtext" id="gtext" aria-live="polite"></div></div>
+<div class="cnt"><span id="gcnt"></span><i><b id="gbar"></b></i></div>
+<p class="hint">Two-finger swipe on a laptop · one-finger swipe on mobile · click to open</p></section>
 
-                            <!-- Project 2: Shafakhana Sahib az-Zaman -->
-                            <div class="carousel-slide">
-                                <div class="project-card-landscape">
-                                    <div class="project-image-container">
-                                        <img src="assets/hospital-1-home.webp" alt="Shafakhana Sahib az-Zaman Portal" class="project-screenshot">
-                                        <div class="project-overlay-gradient">
-                                            <div class="project-meta-info">
-                                                <span class="project-badge">Healthcare Web Portal</span>
-                                                <h3 class="project-title">Shafakhana Sahib az-Zaman</h3>
-                                                <p class="project-desc">A hospital website presenting healthcare services and essential visitor information.</p>
-                                                <a href="#" class="btn-project-link" target="_blank">View Project &rarr;</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+<section id="contact" class="sec pale"><div class="wrap cg">
+<div>
+<span class="ts">Let’s talk</span><h2>Contact Me</h2>
+<p class="intro">Have a question or want to work together? I’m always happy to talk about websites, design, video or AI ideas.</p>
+<form id="cf" novalidate>
+<label for="n">Name</label><input id="n" autocomplete="name" required><small class="err" id="en"></small>
+<label for="e">Email</label><input id="e" type="email" autocomplete="email" required><small class="err" id="ee"></small>
+<label for="m">Message</label><textarea id="m" rows="5" required></textarea><small class="err" id="em"></small>
+<button class="btn pri" type="submit">Send Message</button>
+<p id="fs" role="status"></p>
+</form>
+</div>
+<aside class="ticket2" aria-label="Contact details"><i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><h3>SAY HELLO</h3>
+<ul class="rows"><li><span>EMAIL</span><b>rizaihussain43@gmail.com</b></li><li><span>BASED IN</span><b>QUETTA</b></li><li><span>OPEN TO</span><b>WEB · DESIGN · VIDEO · AI</b></li></ul>
+<a class="mailto" href="mailto:rizaihussain43@gmail.com">write me an email &#8599;</a></aside>
+</div></section>
+</main>
 
-                            <!-- Project 3: StudyNest / Study Planner -->
-                            <div class="carousel-slide">
-                                <div class="project-card-landscape">
-                                    <div class="project-image-container">
-                                        <img src="assets/figma-4-study-plan.webp" alt="StudyNest Study Planner" class="project-screenshot">
-                                        <div class="project-overlay-gradient">
-                                            <div class="project-meta-info">
-                                                <span class="project-badge">Productivity & UI Design</span>
-                                                <h3 class="project-title">StudyNest / Study Planner</h3>
-                                                <p class="project-desc">A study-planning website designed to help organize tasks, study sessions, and progress.</p>
-                                                <a href="#" class="btn-project-link" target="_blank">View Project &rarr;</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+<footer>
+<div class="ft">
+<div><span class="fb">Naseema.</span><p>AI student and creative developer: websites, graphic design and video editing, turning ideas into digital experiences.</p></div>
+<div><h3>Explore</h3><ul><li><a href="#stage" data-go="hero">Home</a></li><li><a href="#about" data-go="about">About Me</a></li><li><a href="#education" data-go="education">Education</a></li><li><a href="#stage" data-go="cases">Projects</a></li><li><a href="#gallery" data-go="gallery">Creative Gallery</a></li><li><a href="#contact" data-go="contact">Contact</a></li></ul></div>
+<div class="cl"><h3>Connect</h3><ul>
+<li><a href="https://github.com/rizaihussain43-cyber" target="_blank" rel="noopener"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></span>GitHub</a></li>
+<li><a href="mailto:rizaihussain43@gmail.com"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>rizaihussain43@gmail.com</a></li>
+</ul></div>
+</div>
+<div class="fbar"><span>&copy; 2026 Naseema Mehrabi. All rights reserved.</span><a href="#stage" data-go="hero">Back to top &uarr;</a></div>
+</footer>
 
-                        </div>
-                    </div>
+<dialog id="pm" aria-labelledby="pt"><button class="x" aria-label="Close">&times;</button><div class="mb" id="pb"></div></dialog>
+<dialog id="gm" aria-labelledby="gt"><button class="x" aria-label="Close">&times;</button><div class="mb" id="gb"></div></dialog>
 
-                    <button class="carousel-control next" id="nextBtn" aria-label="Next project">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"></polyline></svg>
-                    </button>
-                </div>
-
-                <!-- Carousel Indicators -->
-                <div class="carousel-nav-dots" id="carouselNavDots">
-                    <button class="carousel-dot current-dot" data-target="0" aria-label="Slide 1"></button>
-                    <button class="carousel-dot" data-target="1" aria-label="Slide 2"></button>
-                    <button class="carousel-dot" data-target="2" aria-label="Slide 3"></button>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. Creative Gallery Section -->
-        <section id="gallery" class="gallery-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">VISUAL WORKS</span>
-                    <h2 class="section-title">Creative Gallery</h2>
-                    <p class="section-subtitle">Posters, Figma UI layouts, and digital graphic explorations.</p>
-                </div>
-
-                <div class="gallery-masonry-grid" id="galleryGrid">
-                    <!-- Gallery Item 1 -->
-                    <div class="gallery-item" data-title="AI Academy Poster">
-                        <img src="assets/poster-ai-academy.jpg" alt="AI Academy Poster" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span>AI Academy Poster</span>
-                        </div>
-                    </div>
-                    <!-- Gallery Item 2 -->
-                    <div class="gallery-item" data-title="Figma Sign-In UI">
-                        <img src="assets/figma-1-signin.webp" alt="Figma Sign-In UI" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span>Figma Sign-In UI</span>
-                        </div>
-                    </div>
-                    <!-- Gallery Item 3 -->
-                    <div class="gallery-item" data-title="Future Work Concept">
-                        <img src="assets/poster-future-work-1.jpg" alt="Future Work Concept" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span>Future Work Concept</span>
-                        </div>
-                    </div>
-                    <!-- Gallery Item 4 -->
-                    <div class="gallery-item" data-title="Hospital Services">
-                        <img src="assets/hospital-2-services.webp" alt="Hospital Services" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span>Hospital Services</span>
-                        </div>
-                    </div>
-                    <!-- Gallery Item 5 -->
-                    <div class="gallery-item" data-title="Character Design Illustration">
-                        <img src="assets/poster-leo-character.jpg" alt="Character Design" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span>Character Design Illustration</span>
-                        </div>
-                    </div>
-                    <!-- Gallery Item 6 -->
-                    <div class="gallery-item" data-title="Study Dashboard UI">
-                        <img src="assets/figma-2-dashboard.webp" alt="Study Dashboard UI" loading="lazy">
-                        <div class="gallery-overlay">
-                            <span>Study Dashboard UI</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. Contact Section -->
-        <section id="contact" class="contact-section">
-            <div class="section-container">
-                <div class="section-header">
-                    <span class="section-tag">GET IN TOUCH</span>
-                    <h2 class="section-title">Contact Me</h2>
-                    <p class="section-subtitle">Have a question or want to collaborate? Reach out below.</p>
-                </div>
-
-                <div class="contact-card-centered">
-                    <div class="contact-info-block">
-                        <h3>Let's build something wonderful together.</h3>
-                        <p>I am always open to discussing new web development ideas, creative digital design projects, or AI concepts.</p>
-                        
-                        <div class="contact-methods">
-                            <div class="contact-method-item">
-                                <span class="method-icon">✉️</span>
-                                <div>
-                                    <span class="method-label">Email</span>
-                                    <a href="mailto:naseema.placeholder@example.com" class="method-value">naseema.placeholder@example.com</a>
-                                </div>
-                            </div>
-                            <div class="contact-method-item">
-                                <span class="method-icon">📍</span>
-                                <div>
-                                    <span class="method-label">Location</span>
-                                    <span class="method-value">Available Worldwide / Remote</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Modal Lightbox for Gallery -->
-    <div class="lightbox-modal" id="lightboxModal">
-        <button class="lightbox-close" id="lightboxClose">&times;</button>
-        <div class="lightbox-content">
-            <img src="" alt="Enlarged view" id="lightboxImg">
-            <p id="lightboxCaption"></p>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="footer-container">
-            <p>&copy; 2026 Naseema Mehrabi. All rights reserved.</p>
-            <p class="footer-tagline">Crafted with HTML, CSS, and Vanilla JavaScript.</p>
-        </div>
-    </footer>
-
-    <script src="app.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
